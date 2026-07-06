@@ -1,0 +1,1 @@
+pengguna harus menyalin config/database.example.php menjadi config/database.example.php
